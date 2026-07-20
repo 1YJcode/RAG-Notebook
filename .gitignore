@@ -1,0 +1,19 @@
+# Python
+.venv/
+env/
+__pycache__/
+*.pyc
+*.log
+*.db
+.env
+
+# Node / Vue
+node_modules/
+dist/
+.DS_Store
+npm-debug.log*
+npmcache/
+
+# IDE
+.vscode/
+.idea/
