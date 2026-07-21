@@ -58,10 +58,14 @@
 
 | 功能模块 | 界面展示 |
 |---------|:--------|
+| 登录界面 | ![登录界面](./images/login_page.png) |
+| 个人信息 | ![个人信息](./images/profile.png) |
 | 笔记编辑 | ![笔记编辑](./images/editor_note.png) |
-| 笔记列表 | ![笔记列表](./images/note.png) |
-| AI 聊天 | ![AI 聊天](./images/aichat.png) |
+| AI 聊天 | ![AI 聊天](./images/ai_chat.png) |
 | 知识库 | ![知识库](./images/knowledge_manager.png) |
+| 知识回顾 | ![知识回顾](./images/knowledge_review.png) |
+| 文本切割 | ![文本切割](./images/text_splitter.png) |
+| 切换主题/语言 | ![切换主题/语言](./images/change_theme_language.png) |
 
 ## 快速开始
 
@@ -73,10 +77,11 @@
 | uv | 0.11.9 |
 | Node.js | 16+ |
 
-### 进入项目目录
+### 克隆项目
 
 ```bash
-cd <项目目录>
+git clone https://github.com/1YJcode/RAG-Notebook.git
+cd RAG-Notebook
 ```
 
 ### 安装依赖
